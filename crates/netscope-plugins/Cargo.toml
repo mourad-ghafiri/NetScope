@@ -1,0 +1,13 @@
+[package]
+name = "netscope-plugins"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+netscope-core = { path = "../netscope-core" }
+etherparse.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+inventory = "0.3"

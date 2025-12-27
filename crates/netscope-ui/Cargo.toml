@@ -1,0 +1,25 @@
+[package]
+name = "netscope-ui"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "netscope"
+path = "src/main.rs"
+
+[dependencies]
+netscope-core = { path = "../netscope-core" }
+netscope-plugins = { path = "../netscope-plugins" }
+eframe.workspace = true
+egui_extras.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+sysinfo = "0.32"
+netstat2 = "0.9"
+rfd = "0.15"
